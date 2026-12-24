@@ -1,0 +1,23 @@
+4x4 keypad map (assumed physical layout)
+
+1  2  3  A
+4  5  6  B
+7  8  9  C
+*  0  #  D
+
+1 = Save marker
+2 = Next OLED page
+3 = Previous OLED page
+4 = Start recording
+5 = Stop recording
+6 = New CSV session
+7 = Session list hint (browse on web dashboard)
+8 = Save event marker
+9 = Cycle OLED page
+* = Back/status (reserved)
+0 = Home/motion page
+# = Confirm/save marker
+A = Start recording shortcut
+B = Stop recording shortcut
+C = Gyroscope zero-rate calibration (keep still)
+D = System status OLED page
