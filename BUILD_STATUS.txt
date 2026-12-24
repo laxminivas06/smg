@@ -1,2 +1,0 @@
-Build status: source assembled and statically reviewed in this environment.
-An Arduino ESP32 toolchain and the required Arduino libraries were not available here, so a real Arduino IDE compile/upload was NOT performed. Hardware operation must be verified on the user's ESP32 and modules.

@@ -1,0 +1,19 @@
+Smart Writing Glove V1 - 4x4 Matrix Keypad Mapping
+
+Physical Matrix Layout:
+1  2  3  A
+4  5  6  B
+7  8  9  C
+*  0  #  D
+
+Active Keys (7 keys):
+1 = Save current recording session (flushes buffer, closes CSV, finalizes session)
+2 = Next OLED dashboard page (cycles pages 1..5)
+3 = Previous OLED dashboard page (cycles pages 5..1)
+A = Start recording (creates new CSV session if needed)
+B = Stop recording (flushes buffer and safely closes file)
+C = Calibrate sensors (non-blocking stationary MPU6500 gyro bias calibration)
+0 = Return to OLED home screen (Page 1 - System overview)
+
+Disabled Keys (9 keys - completely ignored):
+4, 5, 6, 7, 8, 9, *, #, D = Disabled (no action)
